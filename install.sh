@@ -26,6 +26,7 @@ fi
 echo ""
 echo "Installing dependencies..."
 cd "$REPO_DIR"
+export PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
 pnpm install --frozen-lockfile
 
 echo ""
